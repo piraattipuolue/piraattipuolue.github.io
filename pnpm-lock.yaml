@@ -190,25 +190,25 @@ importers:
         version: 2026.42.0
       '@prettier/plugin-ruby':
         specifier: 4.0.4
-        version: 4.0.4(prettier@3.10.1)
+        version: 4.0.4(prettier@3.10.2)
       '@prettier/plugin-xml':
         specifier: 3.4.2
-        version: 3.4.2(prettier@3.10.1)
+        version: 3.4.2(prettier@3.10.2)
       corepack:
         specifier: latest
-        version: 0.36.0
+        version: 0.37.0
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.2
+        version: 3.10.2
       prettier-plugin-nginx:
         specifier: 2.0.0
-        version: 2.0.0(prettier@3.10.1)
+        version: 2.0.0(prettier@3.10.2)
       prettier-plugin-sh:
         specifier: 0.20.2
-        version: 0.20.2(prettier@3.10.1)
+        version: 0.20.2(prettier@3.10.2)
       prettier-plugin-toml:
         specifier: 4.1.0
-        version: 4.1.0(prettier@3.10.1)
+        version: 4.1.0(prettier@3.10.2)
 
 packages:
 
@@ -411,8 +411,8 @@ packages:
   chevrotain@7.1.1:
     resolution: {integrity: sha512-wy3mC1x4ye+O+QkEinVJkPf5u2vsrDIYW9G7ZuwFl6v/Yu0LwUuT2POsb+NUWApebyxfkQq6+yDfRExbnI5rcw==}
 
-  corepack@0.36.0:
-    resolution: {integrity: sha512-SiiJsBhZqdBiPHTEl6OT3sASrRrKIcYTQMsVGXx6EE/gM8WFMwYjeIX8Tt8RiU4Iv2J6LbT8KpGfCOsBpRWB/w==}
+  corepack@0.37.0:
+    resolution: {integrity: sha512-UUwGVbTx7z3torUdJiXulXyhbU5T1KCpXamE5ol0COoO17+brpf26jy5ehZvG0Lo4tj2KRI1/c7oQkhYGWrTiw==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -445,8 +445,8 @@ packages:
     peerDependencies:
       prettier: ^3.0.3
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -476,7 +476,7 @@ snapshots:
     dependencies:
       '@prettier/plugin-ruby': 4.0.4(prettier@3.9.10)
       '@prettier/plugin-xml': 3.4.2(prettier@3.9.10)
-      corepack: 0.36.0
+      corepack: 0.37.0
       prettier: 3.9.10
       prettier-plugin-nginx: 2.0.0(prettier@3.9.10)
       prettier-plugin-sh: 0.20.2(prettier@3.9.10)
@@ -484,18 +484,18 @@ snapshots:
 
   '@dual-bundle/import-meta-resolve@4.2.1': {}
 
-  '@prettier/plugin-ruby@4.0.4(prettier@3.10.1)':
+  '@prettier/plugin-ruby@4.0.4(prettier@3.10.2)':
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
   '@prettier/plugin-ruby@4.0.4(prettier@3.9.10)':
     dependencies:
       prettier: 3.9.10
 
-  '@prettier/plugin-xml@3.4.2(prettier@3.10.1)':
+  '@prettier/plugin-xml@3.4.2(prettier@3.10.2)':
     dependencies:
       '@xml-tools/parser': 1.0.11
-      prettier: 3.10.1
+      prettier: 3.10.2
 
   '@prettier/plugin-xml@3.4.2(prettier@3.9.10)':
     dependencies:
@@ -600,22 +600,22 @@ snapshots:
     dependencies:
       regexp-to-ast: 0.5.0
 
-  corepack@0.36.0: {}
+  corepack@0.37.0: {}
 
   napi-postinstall@0.3.8: {}
 
-  prettier-plugin-nginx@2.0.0(prettier@3.10.1):
+  prettier-plugin-nginx@2.0.0(prettier@3.10.2):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
 
   prettier-plugin-nginx@2.0.0(prettier@3.9.10):
     dependencies:
       prettier: 3.9.10
 
-  prettier-plugin-sh@0.20.2(prettier@3.10.1):
+  prettier-plugin-sh@0.20.2(prettier@3.10.2):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
-      prettier: 3.10.1
+      prettier: 3.10.2
       sh-syntax: 0.7.0
 
   prettier-plugin-sh@0.20.2(prettier@3.9.10):
@@ -631,12 +631,12 @@ snapshots:
       prettier: 3.9.10
       smol-toml: 1.9.0
 
-  prettier-plugin-toml@4.1.0(prettier@3.10.1):
+  prettier-plugin-toml@4.1.0(prettier@3.10.2):
     dependencies:
-      prettier: 3.10.1
+      prettier: 3.10.2
       tombit: 0.1.7
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   prettier@3.9.10: {}
 
