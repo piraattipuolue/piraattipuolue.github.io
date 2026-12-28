@@ -204,8 +204,8 @@ importers:
         specifier: 2.0.0
         version: 2.0.0(prettier@3.10.3)
       prettier-plugin-sh:
-        specifier: 0.20.2
-        version: 0.20.2(prettier@3.10.3)
+        specifier: 0.21.0
+        version: 0.21.0(prettier@3.10.3)
       prettier-plugin-toml:
         specifier: 4.1.0
         version: 4.1.0(prettier@3.10.3)
@@ -433,6 +433,12 @@ packages:
     peerDependencies:
       prettier: ^3.6.0
 
+  prettier-plugin-sh@0.21.0:
+    resolution: {integrity: sha512-2z4SZ3Per2sxKs3sdK35GVodQbb/RGOQHm7HfBUWCFJbdTIBmm2+ViYJ/qkjGS2v8Zpk3G/ErlPUqYsDHdkquA==}
+    engines: {node: '>=18.0.0'}
+    peerDependencies:
+      prettier: ^3.6.0
+
   prettier-plugin-toml@3.0.2:
     resolution: {integrity: sha512-1t1FOSGaXNy7xN6ffE7ND71VqsnbUtanGEKAD1hTwFDrGIH1cwZ0KH6lMThDVItjdV/UUJWqD3f1+16AHG3eUQ==}
     engines: {node: '>=18.0.0'}
@@ -461,6 +467,10 @@ packages:
   sh-syntax@0.7.0:
     resolution: {integrity: sha512-sgMyAxpHiGgAaNg+gD3ad41vha24CzIjjghD4mdiON1lUafZPLJNYknyjcXmU4geilPstd69zCKkpccY0YvajA==}
     engines: {node: '>=16.0.0'}
+
+  sh-syntax@0.8.7:
+    resolution: {integrity: sha512-zaJUdXFCbDFgtREm3KiqvX3dBlngGY0tumPzHvC5RqX67UuaBLIIZqb16MCbYLGyk5rPYrM+5FlghF+w6WdVUw==}
+    engines: {node: '>=18.0.0'}
 
   smol-toml@1.9.0:
     resolution: {integrity: sha512-hpd+HLON7HdZXqYchMM/+LaTTbdK0AU3NngIJ4KVyWbY9bfQqdL9cD+4yf6dUoU2Ap4VsU0JkQi6FxAI1B2mXQ==}
@@ -612,17 +622,17 @@ snapshots:
     dependencies:
       prettier: 3.9.10
 
-  prettier-plugin-sh@0.20.2(prettier@3.10.3):
-    dependencies:
-      '@reteps/dockerfmt': 0.5.4
-      prettier: 3.10.3
-      sh-syntax: 0.7.0
-
   prettier-plugin-sh@0.20.2(prettier@3.9.10):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
       prettier: 3.9.10
       sh-syntax: 0.7.0
+
+  prettier-plugin-sh@0.21.0(prettier@3.10.3):
+    dependencies:
+      '@reteps/dockerfmt': 0.5.4
+      prettier: 3.10.3
+      sh-syntax: 0.8.7
 
   prettier-plugin-toml@3.0.2(prettier@3.9.10):
     dependencies:
@@ -643,6 +653,8 @@ snapshots:
   regexp-to-ast@0.5.0: {}
 
   sh-syntax@0.7.0: {}
+
+  sh-syntax@0.8.7: {}
 
   smol-toml@1.9.0: {}
 
